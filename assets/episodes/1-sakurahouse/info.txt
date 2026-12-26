@@ -1,0 +1,12 @@
+── 1-sakura house 챕터 정보 ──
+
+title_ja: サクラハウス
+title_en: SAKURA HOUSE
+
+photos: 1-26
+
+ext: JPG
+
+light_color: #EFE9DD
+
+layout: sequence

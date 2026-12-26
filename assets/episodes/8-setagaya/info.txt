@@ -1,0 +1,15 @@
+title_ja: {世田谷|せたがや}お{散歩|さんぽ}
+title_en: A WALK IN SETAGAYA
+
+photos: 1-27
+
+ext: JPG
+
+bg_color: #000000
+text_color: #6f8398
+
+haze: 0
+
+layout: slide
+
+bg: none

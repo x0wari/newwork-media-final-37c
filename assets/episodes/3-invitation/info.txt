@@ -1,0 +1,9 @@
+title_ja: 魅惑の{誘|いざな}い
+title_en: THE INVITATION
+
+photos: 1-20
+
+ext: JPG
+
+light_photos: 11-30
+light_color: #CFC6C0

@@ -1,0 +1,11 @@
+title_ja: {吸血鬼|きゅうけつき}との{晩餐|ばんさん}
+title_en: THE BANQUET
+
+photos: 1-28
+
+ext: JPG
+
+bg_color: #000000
+text_color: #DD4B3E
+
+line_height: 4.5

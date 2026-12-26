@@ -1,0 +1,18 @@
+title_ja: 雨降る池袋、//レインボーロード
+title_en: RAIN,//IKEBUKURO,//RAINBOW ROAD
+
+photos: 1-26
+
+ext: JPG
+
+bg_color: #9db3bd
+text_color: #f3f1ec
+
+film_w: 37
+
+bg_dim: 0.55
+
+title_ja_lh: 1.25
+title_en_lh: 1.75
+
+line_height: 4

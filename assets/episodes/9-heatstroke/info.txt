@@ -1,0 +1,11 @@
+title_ja: 熱中症
+title_en: HEATSTROKE
+
+layout: collage
+
+photos: 1-42
+ext: JPG
+
+bg: none
+bg_color: #F3F2F0
+text_color: #EE2F6F

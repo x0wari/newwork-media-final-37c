@@ -1,0 +1,11 @@
+title_ja: 桃色（ピンク）の迷宮
+title_en: THE PINK MAZE
+
+ext: JPG
+
+ruby_paren: on
+
+bg_color: #ffffff
+text_color: #1a1a1a
+
+layout: sequence

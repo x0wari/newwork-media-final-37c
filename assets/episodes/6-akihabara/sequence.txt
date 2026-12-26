@@ -1,0 +1,13 @@
+photo 001  width=21   ratio=1.54  gap=14
+text  @1   gap=12.8
+text  @2   gap=10
+photo 002  width=12   ratio=1.36  gap=12
+photo 003  width=100  ratio=2.27  gap=22  pos=50%,80%
+vtext @3   left=50    top=16
+text  @4   gap=14
+text  @5   gap=40
+photo 004  width=100  ratio=1.14  gap=50  pos=50%,50%
+
+pachinko 005  top=40
+strip A B C  speed=1
+strip E F G  speed=-1.4  gap=3

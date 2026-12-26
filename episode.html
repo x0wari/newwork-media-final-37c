@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>37°C</title>
+  <link rel="icon" type="image/png" href="assets/img/web-logo.png">
+
+  <link rel="stylesheet" href="css/fonts.css">
+
+  <link rel="stylesheet" href="css/episode.css">
+</head>
+<body>
+
+  <div class="bg" aria-hidden="true"></div>
+
+  <a class="back" href="index.html" aria-label="메인으로 돌아가기">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9.5 4.5 4.5 9.5l5 5"/>
+      <path d="M4.5 9.5H14a5.5 5.5 0 0 1 0 11h-3"/>
+    </svg>
+  </a>
+
+  <header class="titles">
+    <h1 class="t-ja" lang="ja"></h1>
+    <p class="t-en"></p>
+  </header>
+
+  <main class="reader">
+    <div class="film" id="film"></div>
+  </main>
+
+  <div class="notice" id="notice" hidden></div>
+
+  <script src="js/episode.js"></script>
+</body>
+</html>
